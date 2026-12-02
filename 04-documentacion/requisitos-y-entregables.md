@@ -14,7 +14,7 @@ Criterios de evaluación (rúbrica del DOCX): **Excelente 4 · Bueno 3 · Regula
 ## 2. Requisitos por pregunta
 
 ### P1 — Fundamentos visuales y design tokens
-1. Tabla de inventario `Categoría | Valores encontrados | N.º de variantes | Valor propuesto` (azules de marca, grises de texto, bordes, tamaños, radios) + conclusión en dos líneas sobre la dispersión a eliminar.
+1. Tabla de inventario `Categoría | Valores encontrados | N.o de variantes | Valor propuesto` (azules de marca, grises de texto, bordes, tamaños, radios) + conclusión en dos líneas sobre la dispersión a eliminar.
 2. Tabla de contraste medida en **WebAIM** `Combinación | Contraste | Umbral | ¿Cumple?`, con 4.5:1 para texto (WCAG 1.4.3) y 3:1 para bordes/no textual (WCAG 1.4.11). Señalar cuáles fallan y cuál "parece correcta" pero no llega.
 3. Colecciones `Primitives` y `Tokens` en Local variables; ≥9 tokens semánticos (incluye `color/bg/primary`, `color/text/muted`, `color/border/focus`, `color/feedback/error`). **Cada token semántico debe ser alias de un primitivo, nunca un hexadecimal.**
 4. Reemplazar los colores que fallan por valores que cumplan y registrar el contraste nuevo.

@@ -10,7 +10,7 @@
 |---|---:|---|
 | Texto normal (< 24 px peso normal, < 18.66 px negrita) | **4.5:1** | Criterio 1.4.3 |
 | Texto grande (≥ 24 px peso normal, ≥ 18.66 px negrita) | **3:1** | Criterio 1.4.3 |
-| Componentes de UI / Gráficos esenciales (bordes de controles, iconos) | **3:1** | Criterio 1.4.11 |
+| Componentes de UI / Graficos esenciales (bordes de controles, iconos) | **3:1** | Criterio 1.4.11 |
 
 ---
 
@@ -28,9 +28,9 @@
 | 8 | **`#D9D9D9` sobre `#FFFFFF`** (Borde sutil original) — Ratio **1.41:1** | Borde no textual de componente → mínimo **3:1** si identifica control; documento reserva este color para “separación decorativa” (Tabla 4.2 y 4.3) | ❌ **Falla** (para controles) | `Captura de pantalla 2026-12-01 151237.png` |
 | 9 | **`#CCCCCC` sobre `#FFFFFF`** (Borde original alternativo) — Ratio **1.61:1** | Idem anterior → mínimo **3:1** para identificación de componente (Tabla 4.2) | ❌ **Falla** (para controles) | `Captura de pantalla 2026-12-01 151307.png` |
 | 10 | **Blanco `#FFFFFF` sobre `brand-700 #1558B0`** (Enlace/estado propuesto) — Ratio **6.87:1** | Token propuesto para enlaces e interacción → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | `Captura de pantalla 2026-12-01 151328.png` |
-| 11 | **Blanco `#FFFFFF` sobre `success-800 #1B5E20`** (Estado éxito propuesto) — Ratio **7.87:1** | Token semántico éxito/disponibilidad → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
-| 12 | **Blanco `#FFFFFF` sobre `warning-800 #8A4B08`** (Estado advertencia propuesto) — Ratio **6.79:1** | Token semántico advertencia → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
-| 13 | **Blanco `#FFFFFF` sobre `danger-700 #B3261E`** (Estado peligro propuesto) — Ratio **6.54:1** | Token semántico peligro/cancelación → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
+| 11 | **Blanco `#FFFFFF` sobre `success-800 #1B5E20`** (Estado éxito propuesto) — Ratio **7.87:1** | Token semantico éxito/disponibilidad → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
+| 12 | **Blanco `#FFFFFF` sobre `warning-800 #8A4B08`** (Estado advertencia propuesto) — Ratio **6.79:1** | Token semantico advertencia → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
+| 13 | **Blanco `#FFFFFF` sobre `danger-700 #B3261E`** (Estado peligro propuesto) — Ratio **6.54:1** | Token semantico peligro/cancelación → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
 | 14 | **`text-primary #333333` sobre `#FFFFFF`** — Ratio **12.63:1** | Texto principal propuesto → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
 | 15 | **`text-secondary #595959` sobre `#FFFFFF`** — Ratio **7.00:1** | Texto secundario propuesto → mínimo **4.5:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
 | 16 | **`border-strong #767676` sobre `#FFFFFF`** — Ratio **4.54:1** | Borde fuerte de control → mínimo **3:1** (Tabla 4.3) | ✅ **Pasa** | *(validado en Tabla 4.3; sin captura dedicada)* |
@@ -119,4 +119,4 @@
 
 ---
 
-**Nota metodológica:** Los ratios provienen del cálculo de luminancia relativa WCAG (fórmula en §4.1 del documento base) y fueron verificados con la herramienta **WebAIM Contrast Checker** (capturas adjuntas). Este informe no sustituye una auditoría completa de interfaz.
+**Nota metodológica:** Los ratios provienen del calculo de luminancia relativa WCAG (fórmula en §4.1 del documento base) y fueron verificados con la herramienta **WebAIM Contrast Checker** (capturas adjuntas). Este informe no sustituye una auditoría completa de interfaz.

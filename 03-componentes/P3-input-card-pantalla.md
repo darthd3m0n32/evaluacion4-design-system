@@ -29,16 +29,16 @@
 | `Show icon` | Boolean | Mostrar/ocultar ícono (p. ej. calendario o error) |
 
 ### 1.4 Error sin depender del color (WCAG 1.4.1)
-- Añadir **ícono** de error en el `Field` **y** un mensaje textual.
+- Aadir **ícono** de error en el `Field` **y** un mensaje textual.
 - Mensaje obligatorio en el campo DNI: **"Ingrese un DNI de 8 dígitos"**.
 - El color (`color/feedback/error`) es refuerzo, no la única señal.
 
 ### 1.5 Pasos de construcción
 1. Crear frame base con Auto Layout vertical (Label / Field / Helper).
-2. Añadir `Label` (Text), `Field` (frame con fill `bg/surface`, radio `radius/md`, borde `border/strong`) y `Helper` (Text).
+2. Aadir `Label` (Text), `Field` (frame con fill `bg/surface`, radio `radius/md`, borde `border/strong`) y `Helper` (Text).
 3. Vincular colores a variables (no hex).
 4. Crear variantes `State`: Default, Focus, Filled, Error, Disabled.
-5. Añadir propiedades `Label`, `Placeholder`, `Helper`, `Show helper`, `Show icon`.
+5. Aadir propiedades `Label`, `Placeholder`, `Helper`, `Show helper`, `Show icon`.
 6. En `Error`, agregar ícono + mensaje. Capturar el component set con los 5 estados.
 
 ## 2. Componente Card
@@ -64,7 +64,7 @@
 2. Crear variante **Horizontal**: Auto Layout horizontal, contenido + bloque de acciones.
 3. Vincular fondo/radio/efecto a tokens.
 4. Colocar instancias de `Button` en el bloque de acciones.
-5. Añadir propiedades `Show image` y `Show actions`.
+5. Aadir propiedades `Show image` y `Show actions`.
 6. Capturar el component set con ambos layouts y el panel de propiedades.
 
 ## 3. Pantalla "Reservar cita"

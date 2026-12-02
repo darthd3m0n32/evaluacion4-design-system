@@ -137,7 +137,7 @@
 
 ## 7. Evaluación crítica de una paleta candidata (rol de IA)
 
-> Esta sección evalúa una **paleta candidata** (el tipo de propuesta que suele devolver una IA al pedir "una paleta accesible"). No sustituye el registro real del prompt/respuesta, que el estudiante documenta en la bitácora.
+> Esta sección evalua una **paleta candidata** (el tipo de propuesta que suele devolver una IA al pedir "una paleta accesible"). No sustituye el registro real del prompt/respuesta, que el estudiante documenta en la bitácora.
 
 | Color candidato | Uso propuesto | Contraste vs blanco | ¿La IA suele afirmar AA? | Veredicto verificado |
 |---|---|---:|---|---|
@@ -152,7 +152,7 @@
 
 ## 8. Implementación en Figma (pasos)
 
-1. Abrir `DS-Rojas-Eval03` → panel derecho → **Local variables** (o menú Assets).
+1. Abrir `DS-Rojas-Eval03` → panel derecho → **Local variables** (o menu Assets).
 2. Crear colección **Primitives**; dentro, grupos `brand`, `neutral`, `status`. Crear cada variable tipo **Color** con su hex de la tabla 3.1.
 3. Crear colección **Tokens**; crear las variables de la tabla 3.2 tipo **Color**.
 4. Para cada token semántico, en el valor elegir **alias** a la variable primitiva (icono de variable / "Create alias"). El panel debe mostrar la flecha de alias, no un hex.

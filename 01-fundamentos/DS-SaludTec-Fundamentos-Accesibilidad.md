@@ -2,17 +2,17 @@
 
 ## 1. Objetivo
 
-Normalizar la paleta de colores del sistema de diseño DS-SaludTec para
+Normalizar la paleta de colores del sistema de dise o DS-SaludTec para
 una aplicación de reserva de citas médicas, manteniendo una identidad
 visual médica, profesional y confiable.
 
 La propuesta busca:
 
 -   Texto normal con contraste mínimo de **4.5:1**.
--   Bordes y elementos gráficos relevantes con contraste mínimo de
+-   Bordes y elementos graficos relevantes con contraste mínimo de
     **3:1** respecto a los colores adyacentes, cuando corresponda según
     WCAG.
--   Una paleta coherente, semántica y reutilizable.
+-   Una paleta coherente, semantica y reutilizable.
 -   Conservar los colores originales que ya cumplen, evitando cambios
     innecesarios.
 -   Mantener un registro de los valores originales y de las decisiones
@@ -29,13 +29,13 @@ Los criterios de referencia son WCAG 2.2 nivel AA:
   --------------------------------------------- ------------------
   Texto normal                                               4.5:1
   Texto grande                                                 3:1
-  Componentes e información gráfica necesaria                  3:1
+  Componentes e información grafica necesaria                  3:1
 
 Se considera texto grande, en general, texto de al menos 24 CSS px en
 peso normal o aproximadamente 18.66 CSS px en negrita.
 
 El contraste no textual de 3:1 se aplica a componentes e información
-gráfica necesaria para comprender o utilizar la interfaz. No todos los
+grafica necesaria para comprender o utilizar la interfaz. No todos los
 separadores decorativos necesitan cumplir ese umbral.
 
 ### 2.1 Fórmula
@@ -43,12 +43,12 @@ separadores decorativos necesitan cumplir ese umbral.
 La relación de contraste se calcula mediante la luminancia relativa:
 
 \[ CR =
-`\frac{L_{\text{más clara}} + 0.05}{L_{\text{más oscura}} + 0.05}`{=tex}
+`\frac{L_{\text{mas clara}} + 0.05}{L_{\text{mas oscura}} + 0.05}`{=tex}
 \]
 
 Donde `L` representa la luminancia relativa de cada color.
 
-Los valores de contraste de este documento son cálculos matemáticos para
+Los valores de contraste de este documento son calculos matematicos para
 los pares hexadecimales indicados. No son resultados copiados ni
 certificados por WebAIM.
 
@@ -98,7 +98,7 @@ manera, diferentes componentes pueden reutilizar los mismos colores.
                                                   de campos y controles
   -----------------------------------------------------------------------
 
-### 3.4 Estados semánticos
+### 3.4 Estados semanticos
 
   -----------------------------------------------------------------------
   Token                   Hexadecimal             Uso
@@ -165,7 +165,7 @@ funcionan sobre blanco según las combinaciones calculadas.
 `text-primary` también cumple sobre los fondos secundarios y de marca
 indicados.
 
-### 4.3 Estados semánticos
+### 4.3 Estados semanticos
 
 Se recomienda texto blanco sobre los fondos oscuros de estado.
 
@@ -187,7 +187,7 @@ Estos resultados solo justifican texto blanco sobre los fondos
 indicados. No demuestran que esos colores funcionen sobre cualquier otro
 fondo.
 
-### 4.4 Bordes y elementos gráficos
+### 4.4 Bordes y elementos graficos
 
   ------------------------------------------------------------------------
   Borde /      Fondo               Contraste           Umbral Resultado
@@ -271,7 +271,7 @@ aunque dejen de utilizarse como tokens activos.
 **Estado: pendiente de validación externa.**
 
 No se han ejecutado estas pruebas en WebAIM. Por tanto, los valores de
-contraste anteriores son cálculos matemáticos y no deben presentarse
+contraste anteriores son calculos matematicos y no deben presentarse
 como resultados obtenidos de esa herramienta.
 
 Herramienta: [WebAIM Contrast
@@ -298,7 +298,7 @@ Checker](https://webaim.org/resources/contrastchecker/).
 2.  Introducir el color de primer plano en **Foreground**.
 3.  Introducir el color de fondo en **Background**.
 4.  Revisar la relación de contraste y los indicadores WCAG.
-5.  Comparar el resultado con el cálculo registrado en este documento.
+5.  Comparar el resultado con el calculo registrado en este documento.
 6.  Registrar el resultado real de WebAIM y la fecha de verificación.
 
 ### 6.3 Combinaciones adicionales pendientes
@@ -307,7 +307,7 @@ También se deben revisar:
 
 -   Texto blanco sobre fondos de marca en estados hover y pressed.
 -   Texto de estado sobre fondos suaves de éxito, error y advertencia.
--   Bordes contra cada superficie donde se utilizarán.
+-   Bordes contra cada superficie donde se utilizaran.
 -   Contornos de foco y estados de selección.
 -   Contraste de iconos funcionales.
 -   Estados disabled, teniendo en cuenta los criterios WCAG aplicables.

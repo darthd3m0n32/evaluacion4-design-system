@@ -1,21 +1,21 @@
 # P2 — Tipografía, espaciado y componente Button (DS-SaludTec)
 
-> **Objetivo:** definir la escala tipográfica y de espaciado, diagnosticar el botón heredado y especificar un componente Button con 12 variantes usando auto layout y tokens de P1.
+> **Objetivo:** definir la escala tipografica y de espaciado, diagnosticar el botón heredado y especificar un componente Button con 12 variantes usando auto layout y tokens de P1.
 > **Regla de honestidad:** las secciones de implementación son **especificación + pasos**. No se declaran "completadas" hasta existir captura real de Figma.
 
 ## 1. Escala modular
 
 Base `16 px`, razón `1.25`: `16 × 1.25ⁿ` para n = 1…4.
 
-| n | Cálculo | Valor | Ajuste a múltiplo de 4 |
+| n | Calculo | Valor | Ajuste a múltiplo de 4 |
 |---|---:|---:|---:|
 | 1 | 16 × 1.25 | 20.00 | **20** |
 | 2 | 20 × 1.25 | 25.00 | **24** |
 | 3 | 25 × 1.25 | 31.25 | **32** |
 | 4 | 31.25 × 1.25 | 39.0625 | **40** |
 
-**Por qué 20/24/32/40:** se **aproxima cada valor al múltiplo de 4 más cercano** para mantener una retícula consistente (no es redondeo convencional):
-- 25 → 24 (múltiplo de 4 más cercano; 28 quedaría 3 px arriba).
+**Por qué 20/24/32/40:** se **aproxima cada valor al múltiplo de 4 mas cercano** para mantener una retícula consistente (no es redondeo convencional):
+- 25 → 24 (múltiplo de 4 mas cercano; 28 quedaría 3 px arriba).
 - 31.25 → 32 (0.75 px de diferencia).
 - 39.0625 → 40 (0.94 px de diferencia).
 El **interlineado** también se fija en múltiplos de 4 (16, 20, 24, 28, 32, 40, 48) para alinear líneas a la retícula.
@@ -28,12 +28,12 @@ Escala resultante: **16 (base), 20, 24, 32, 40** px.
 |---:|---|---|
 | 13 px | `Caption` (12) | 13 equidista de 12/14; se baja a 12 por ser metadato/etiqueta auxiliar y evitar un tamaño único. |
 | 14 px | `Body/Small` (14) | Coincidencia exacta con el escalón 14. |
-| 15 px | `Body/Regular` (16) | 15 está entre 14 y 16; se sube a 16 para lectura y controles estándar. |
-| 17 px | `Body/Large` (18) | 17 está entre 16 y 18; se sube a 18 por ser texto destacado. |
+| 15 px | `Body/Regular` (16) | 15 esta entre 14 y 16; se sube a 16 para lectura y controles estandar. |
+| 17 px | `Body/Large` (18) | 17 esta entre 16 y 18; se sube a 18 por ser texto destacado. |
 | 18 px | `Body/Large` (18) | Coincidencia exacta con el escalón 18. |
-| 22 px | `Heading/H2` (24) | 22 está entre 20 y 24; se lleva a 24 para encabezado de sección. |
-| 26 px | `Heading/H2` (24) | 26 está entre 24 y 28; converge a 24 (elimina el casi-duplicado con 22). |
-| 30 px | `Heading/H1` (32) | 30 está entre 28 y 32; se lleva a 32 por encabezado de página. |
+| 22 px | `Heading/H2` (24) | 22 esta entre 20 y 24; se lleva a 24 para encabezado de sección. |
+| 26 px | `Heading/H2` (24) | 26 esta entre 24 y 28; converge a 24 (elimina el casi-duplicado con 22). |
+| 30 px | `Heading/H1` (32) | 30 esta entre 28 y 32; se lleva a 32 por encabezado de pagina. |
 
 **Resultado:** 8 tamaños originales → 6 escalones reales (12, 14, 16, 18, 24, 32), eliminando 15/17/22/26/30 como valores aislados.
 
@@ -44,11 +44,11 @@ Escala resultante: **16 (base), 20, 24, 32, 40** px.
 | # | Text Style | Tamaño | Peso | Interlineado | Uso orientativo |
 |---:|---|---:|---|---:|---|
 | 1 | `Heading/Display` | 40 | Bold 700 | 48 | Título principal destacado |
-| 2 | `Heading/H1` | 32 | Bold 700 | 40 | Encabezado de página |
+| 2 | `Heading/H1` | 32 | Bold 700 | 40 | Encabezado de pagina |
 | 3 | `Heading/H2` | 24 | SemiBold 600 | 32 | Encabezado de sección |
 | 4 | `Heading/H3` | 20 | SemiBold 600 | 28 | Encabezado pequeño |
 | 5 | `Body/Large` | 18 | Regular 400 | 28 | Texto destacado |
-| 6 | `Body/Regular` | 16 | Regular 400 | 24 | Texto estándar |
+| 6 | `Body/Regular` | 16 | Regular 400 | 24 | Texto estandar |
 | 7 | `Body/Small` | 14 | Regular 400 | 20 | Texto secundario |
 | 8 | `Caption` | 12 | Medium 500 | 16 | Metadatos y etiquetas auxiliares |
 
@@ -65,18 +65,18 @@ Escala resultante: **16 (base), 20, 24, 32, 40** px.
 | `space/20` | 20 px | Separación de grupos |
 | `space/24` | 24 px | Padding de pantalla / horizontal de botón |
 | `space/28` | 28 px | Separación de secciones |
-| `space/32` | 32 px | Márgenes amplios |
+| `space/32` | 32 px | Margenes amplios |
 | `space/36` | 36 px | Separación destacada |
-| `space/40` | 40 px | Bloques de página |
+| `space/40` | 40 px | Bloques de pagina |
 | `space/44` | 44 px | Casos especiales |
-| `space/48` | 48 px | Separación máxima |
+| `space/48` | 48 px | Separación maxima |
 
 ### 3.3 Colección `Radius`
 
 | Token | Valor | Uso |
 |---|---:|---|
 | `radius/sm` | 4 px | Elementos compactos y detalles |
-| `radius/md` | 8 px | Botones, campos y controles estándar |
+| `radius/md` | 8 px | Botones, campos y controles estandar |
 | `radius/lg` | 12 px | Badges, chips y tarjetas pequeñas |
 
 > `radius/xl = 16 px` queda como token opcional para contenedores destacados (según Fundamentos).
@@ -94,9 +94,9 @@ Datos: capa `btn azul copia 3`; Frame **sin Auto Layout**; W 120 **Fixed**, H 32
 |---:|---|---|---|
 | 1 | Sin Auto Layout | El texto no se adapta; cualquier cambio de copy rompe la composición | Aplicar Auto Layout (Shift+A) y Hug contents |
 | 2 | W 120 / H 32 fijos | Textos largos se recortan o desbordan; no escala | Dimensionar por Hug contents con padding |
-| 3 | Alto 32 px | Área táctil pequeña; por debajo del mínimo de 24×24 (WCAG 2.5.8) y del recomendado 44 | Fijar alto 44 px |
-| 4 | Fill `#2B7BD6` sin token y contraste 4.28:1 | Falla AA (4.5:1) y "no se sabe cuál es el azul" | Usar `color/bg/primary` (alias verificado) |
-| 5 | Texto Inter Medium 15 fuera de escala | Inconsistencia tipográfica entre pantallas | Usar `Body/Regular` (16) |
+| 3 | Alto 32 px | Area tactil pequeña; por debajo del mínimo de 24×24 (WCAG 2.5.8) y del recomendado 44 | Fijar alto 44 px |
+| 4 | Fill `#2B7BD6` sin token y contraste 4.28:1 | Falla AA (4.5:1) y "no se sabe cual es el azul" | Usar `color/bg/primary` (alias verificado) |
+| 5 | Texto Inter Medium 15 fuera de escala | Inconsistencia tipografica entre pantallas | Usar `Body/Regular` (16) |
 | 6 | Sin estados Hover/Focus/Disabled | Sin feedback ni foco visible; no operable por teclado (WCAG 2.4.7) | Crear variante `State` con foco anillado |
 | 7 | Nombres `btn azul copia 3`, `copia 2`, `copia`… | Duplicados y ambigüedad; difícil mantener | Un único componente `Button` con variantes/propiedades |
 | 8 | Radio 6 fuera de la escala (4/8/12) | Redondeo inconsistente entre botones | Usar `radius/md` (8) |
@@ -136,7 +136,7 @@ Datos: capa `btn azul copia 3`; Frame **sin Auto Layout**; W 120 **Fixed**, H 32
 1. Crear el frame base y aplicar **Auto Layout** (Shift + A).
 2. Configurar padding (`space/12`/`space/24`), gap (`space/8`), alto 44, radio `radius/md`.
 3. Vincular fill/text/border a las variables de P1 (no hex).
-4. Añadir `Label` (Text), `Show icon` (Boolean) e `Icon` (Instance swap) como component properties.
+4. Aadir `Label` (Text), `Show icon` (Boolean) e `Icon` (Instance swap) como component properties.
 5. Crear las 3 variantes `Type` y las 4 `State`; unirlas con **Combine as variants** en **un** component set.
 6. Verificar que el panel muestra **12 variantes** y las 3 propiedades.
 7. Capturar el component set y el panel de propiedades (evidencia obligatoria).
@@ -150,7 +150,7 @@ Datos: capa `btn azul copia 3`; Frame **sin Auto Layout**; W 120 **Fixed**, H 32
 | Heredado (Fixed) | `Confirmar reserva de cita médica` | El texto se desborda o se recorta (ancho fijo 120) | Captura "antes" |
 | Nuevo Button (Hug) | `Confirmar reserva de cita médica` | El botón crece con el texto manteniendo padding | Captura "después" |
 
-**Explicación:** *Fixed* fija el ancho/alto y no respeta el contenido; *Hug contents* ajusta el tamaño al contenido, por lo que el texto nunca se recorta. **Alto 44 px > 24 px**, por lo que supera la dimensión mínima de objetivo de WCAG 2.5.8; sin embargo, **no se declara cumplimiento total** hasta revisar el espaciado/área real del objetivo (la norma considera excepciones y separación entre objetivos).
+**Explicación:** *Fixed* fija el ancho/alto y no respeta el contenido; *Hug contents* ajusta el tamaño al contenido, por lo que el texto nunca se recorta. **Alto 44 px > 24 px**, por lo que supera la dimensión mínima de objetivo de WCAG 2.5.8; sin embargo, **no se declara cumplimiento total** hasta revisar el espaciado/area real del objetivo (la norma considera excepciones y separación entre objetivos).
 
 ## 7. Verificación de pasos de IA contra Figma (plantilla)
 
@@ -168,7 +168,7 @@ Datos: capa `btn azul copia 3`; Frame **sin Auto Layout**; W 120 **Fixed**, H 32
 
 ## 8. Checklist de P2
 
-- [x] Cálculo modular (n=1…4) y ajuste a múltiplos de 4.
+- [x] Calculo modular (n=1…4) y ajuste a múltiplos de 4.
 - [x] 8 tamaños mapeados (sin omitir ninguno).
 - [x] 8 Text Styles definidos.
 - [x] `Spacing` (4…48), `Radius` (sm/md/lg) y `Elevation/1` definidos.

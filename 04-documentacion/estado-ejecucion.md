@@ -98,7 +98,7 @@ git init
 git config user.name "TuNombre"
 git config user.email "tu.email@ejemplo.com"
 
-# Añadir todos los archivos
+# Aadir todos los archivos
 git add .
 
 # Commit 1: Estructura inicial
