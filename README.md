@@ -1,14 +1,14 @@
 ﻿# DS-SaludTec — System Design Documentation
 
 **Course:** Evaluación 04 — Diseño de Sistema de Diseño  
-**Student:** Rojas  
+**Student:** Samuel David Rojas Gil
 **Repository:** evaluacion04-duia  
 
-## Description
+## Descripcion
 
-This project documents the DS-SaludTec design system, including design tokens, components, and accessibility validation. The system was developed following the DTCG 2025.10 specification and includes color tokens, typography scales, spacing, radius values, and component specifications for Button, Input, and Card components. All design decisions are based on WCAG AA compliance and verified contrast ratios.
+Examen 04 de interfazes 2do ciclo donde se crea un sistema de diseño con componentes, arregos, incluyendo un prototipo de la add Salud-Tec.
 
-## Figma Integration
+## Proyecto de Figma
 
 - **Figma File:** DS-SaludTec (can view)
 - **Link:** [DS-Rojas-Eval03](https://www.figma.com/design/HxdRGGkziazLCBi2iToa1L/DS-Rojas-Eval03?node-id=1-2&t=GbjPRUFN55PNjUMW-1)
